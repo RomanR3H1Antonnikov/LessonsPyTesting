@@ -5,9 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="dbd24dd1-57af-45f0-ae4f-0b7ec9d5d74c" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/tests/conftest.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_mail_1.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_mail_1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_mail_2.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_mail_2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_order.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,11 +47,17 @@
   "keyToString": {
     "Python tests.Python tests in test_mail.py.executor": "Run",
     "Python tests.Python tests in test_mail_2.py.executor": "Run",
+    "Python tests.Python tests in test_order.py.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "git-widget-placeholder": "master",
     "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Programming\LessonPyTesting\tests" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
